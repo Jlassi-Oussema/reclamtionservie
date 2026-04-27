@@ -1,0 +1,30 @@
+spring:
+  application:
+    name: reclamation-service
+    web:
+      resources:
+        static-locations: file:uploads/
+
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/reclamation_service_db
+    username: root
+    password: ""
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+server:
+  port: 8086
+
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://admin:admin123@localhost:8761/eureka/
